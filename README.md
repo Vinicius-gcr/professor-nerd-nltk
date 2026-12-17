@@ -2,7 +2,7 @@
 
 Python chatbot that talks about video games in Portuguese. It uses pattern recognition with NLTK to answer about genres, compare titles, recommend games for beginners and veterans, and deal with input it does not recognize.
 
-This is the first version of Professor Nerd. The version with local generative AI is in [professor-nerd-gpt4all](https://github.com/Vinicius-gcr/professor-nerd-gpt4all).
+This is the first version of Professor Nerd. The version with local generative AI is in [video-game-chatbot-gpt4all](https://github.com/Vinicius-gcr/video-game-chatbot-gpt4all).
 
 ![Terminal conversation with Professor Nerd](docs/terminal-demo.png)
 
@@ -24,8 +24,8 @@ A real run of `python professor_nerd.py`. The bot asks whether the person is a b
 ## Running it
 
 ```bash
-git clone https://github.com/Vinicius-gcr/professor-nerd-nltk.git
-cd professor-nerd-nltk
+git clone https://github.com/Vinicius-gcr/video-game-chatbot-nltk.git
+cd video-game-chatbot-nltk
 pip install -r requirements.txt
 python professor_nerd.py
 ```
