@@ -1,23 +1,23 @@
-# Professor Nerd com NLTK
+# Professor Nerd with NLTK
 
-Chatbot em Python que conversa sobre jogos eletrônicos em português. Usa reconhecimento de padrões com NLTK para responder sobre gêneros (FPS, MOBA, RPG...), comparar títulos, recomendar jogos para iniciantes e veteranos e lidar com entradas que não reconhece.
+Python chatbot that talks about video games in Portuguese. It uses pattern recognition with NLTK to answer about genres, compare titles, recommend games for beginners and veterans, and deal with input it does not recognize.
 
-É a primeira versão do Professor Nerd. A versão com IA generativa local está em [professor-nerd-gpt4all](https://github.com/Vinicius-gcr/professor-nerd-gpt4all).
+This is the first version of Professor Nerd. The version with local generative AI is in [professor-nerd-gpt4all](https://github.com/Vinicius-gcr/professor-nerd-gpt4all).
 
-## Funcionalidades
+## Features
 
-- Respostas por regras e expressões regulares (NLTK), sem custo de API.
-- Conversa sobre gêneros: FPS, MOBA, RPG, battle royale e outros.
-- Recomendações por perfil: jogos para iniciantes, para quem já joga há anos, gratuitos e pagos.
-- Comparações e curiosidades sobre títulos conhecidos.
-- Sistema de fallback: quando não entende, sugere exemplos de perguntas e evita repetir a mesma resposta.
-- Encerramento com `sair`, `exit` ou `quit`.
+- Answers built from rules and regular expressions (NLTK), with no API cost.
+- Conversation about genres: FPS, MOBA, RPG, battle royale and others.
+- Recommendations by profile: games for beginners, for people who have played for years, free and paid titles.
+- Comparisons and trivia about well known games.
+- Fallback system: when it does not understand, it suggests example questions and avoids repeating the same answer.
+- Ends with `sair`, `exit` or `quit`.
 
-## Requisitos
+## Requirements
 
-- Python 3.10 ou superior
+- Python 3.10 or newer
 
-## Como executar
+## Running it
 
 ```bash
 git clone https://github.com/Vinicius-gcr/professor-nerd-nltk.git
@@ -26,11 +26,11 @@ pip install -r requirements.txt
 python professor_nerd.py
 ```
 
-A conversa acontece no terminal. Digite sua mensagem e pressione Enter.
+The conversation happens in the terminal. Type a message and press Enter.
 
-## Estrutura
+## Files
 
 ```
-professor_nerd.py  # padrões de conversa, fallbacks e laço do chat
-requirements.txt   # dependências
+professor_nerd.py  # conversation patterns, fallbacks and the chat loop
+requirements.txt   # dependencies
 ```
