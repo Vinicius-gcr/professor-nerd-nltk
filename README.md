@@ -1,8 +1,8 @@
-# Professor Nerd — Chatbot de Jogos
+# Professor Nerd com NLTK
 
 Chatbot em Python que conversa sobre jogos eletrônicos em português. Usa reconhecimento de padrões com NLTK para responder sobre gêneros (FPS, MOBA, RPG...), comparar títulos, recomendar jogos para iniciantes e veteranos e lidar com entradas que não reconhece.
 
-É a primeira versão do Professor Nerd. A versão com IA generativa local (GPT4All) está em [Professor-Nerd-AI-Gaming-Chatbot-GPT4All](https://github.com/Vinicius-gcr/Professor-Nerd-AI-Gaming-Chatbot-GPT4All).
+É a primeira versão do Professor Nerd. A versão com IA generativa local está em [professor-nerd-gpt4all](https://github.com/Vinicius-gcr/professor-nerd-gpt4all).
 
 ## Funcionalidades
 
@@ -20,8 +20,8 @@ Chatbot em Python que conversa sobre jogos eletrônicos em português. Usa recon
 ## Como executar
 
 ```bash
-git clone https://github.com/Vinicius-gcr/Professor-Nerd---Chatbot-de-Jogos.git
-cd Professor-Nerd---Chatbot-de-Jogos
+git clone https://github.com/Vinicius-gcr/professor-nerd-nltk.git
+cd professor-nerd-nltk
 pip install -r requirements.txt
 python professor_nerd.py
 ```
