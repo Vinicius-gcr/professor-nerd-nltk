@@ -4,6 +4,10 @@ Python chatbot that talks about video games in Portuguese. It uses pattern recog
 
 This is the first version of Professor Nerd. The version with local generative AI is in [professor-nerd-gpt4all](https://github.com/Vinicius-gcr/professor-nerd-gpt4all).
 
+![Terminal conversation with Professor Nerd](docs/terminal-demo.png)
+
+A real run of `python professor_nerd.py`. The bot asks whether the person is a beginner before recommending, explains genres when asked, and closes on `sair`.
+
 ## Features
 
 - Answers built from rules and regular expressions (NLTK), with no API cost.
